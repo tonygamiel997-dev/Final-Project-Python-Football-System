@@ -1,0 +1,6 @@
+1,Tony,19,RW,4,4
+2,Fatio,20,LW,2,15
+3,Gianni,21,CM,3,10
+4,Noah,22,CB,1,5
+5,Sahin,23,GK,0,30
+6,jamal,19,rw,122,3
